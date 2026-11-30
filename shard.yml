@@ -1,0 +1,12 @@
+name: garnet-scene-signals
+version: 0.1.0
+crystal: ">= 1.19.1"
+license: MIT
+description: Signal bindings and retained scene extraction for Garnet
+
+dependencies:
+  garnet-scene:
+    path: ../scene
+  garnet-signals:
+    path: ../signals
+
