@@ -6,7 +6,9 @@ description: Signal bindings and retained scene extraction for Garnet
 
 dependencies:
   garnet-scene:
-    path: ../scene
+    github: garnet-engine/scene
+    branch: main
   garnet-signals:
-    path: ../signals
+    github: garnet-engine/signals
+    branch: main
 
